@@ -1,0 +1,8 @@
+schema_version: 1
+orbit_id: research-plan
+template:
+    source_kind: remote_git
+    source_repo: https://github.com/sprneft0604-code/research-plan-orbit.git
+    source_ref: orbit-template/research-plan
+    template_commit: 146df18cc827bd5d1a19bd266b9be7be7678c7f3
+applied_at: 2026-04-14T10:45:32Z

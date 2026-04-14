@@ -1,0 +1,8 @@
+schema_version: 1
+orbit_id: tdd
+template:
+    source_kind: remote_git
+    source_repo: https://github.com/zack-nova/orbit-tdd-template.git
+    source_ref: orbit-template/tdd
+    template_commit: 5d9595a77ef33e2de9d7f8f5d0e344908ca66c3b
+applied_at: 2026-04-14T10:45:32Z

@@ -1,0 +1,8 @@
+schema_version: 1
+orbit_id: review
+template:
+    source_kind: remote_git
+    source_repo: https://github.com/sprneft0604-code/review-orbit.git
+    source_ref: orbit-template/review
+    template_commit: 1ff5b53de0e27b66a3c10b98ac1e59c118a6182b
+applied_at: 2026-04-14T10:45:32Z
